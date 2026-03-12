@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"C:\\\\Users\\\\cesarbenitez_ravn\\\\source\\\\repos\\\\ApiFullTemplate\" && dotnet build 2>&1 | grep -E \"\\(error|warning NU190|Build succeeded|FAILED\\)\" | head -30)"
+    ]
+  }
+}
